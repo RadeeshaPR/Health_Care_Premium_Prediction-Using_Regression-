@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2484198d-5584-4980-8595-da3af33b71fb" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/app/prediction_helper.py" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.3558587786311576" />
+      <entry key="MS500" value="3.526300476524085" />
+      <entry key="S2" value="7.256906132828512" />
+      <entry key="S5" value="10.280071740457773" />
+      <entry key="S10" value="12.427242612164596" />
+      <entry key="S30" value="14.589529003664854" />
+      <entry key="S60" value="15.262222240781911" />
+      <entry key="M2" value="15.62253187045564" />
+      <entry key="M5" value="15.849409894036164" />
+      <entry key="M10" value="16.10387602976163" />
+      <entry key="M15" value="16.74433260514772" />
+      <entry key="M30" value="19.583628732026405" />
+      <entry key="H1" value="23.77741314114347" />
+      <entry key="H2" value="27.4842202529488" />
+      <entry key="H4" value="29.96767256864477" />
+      <entry key="D1" value="32.45151222116624" />
+      <entry key="W1" value="32.920517093907215" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="6.816390589313359E-253" />
+      <entry key="S10" value="8.256143524257171E-127" />
+      <entry key="S30" value="9.381214756629519E-43" />
+      <entry key="S60" value="9.6856671203534E-22" />
+      <entry key="M2" value="3.112180444696836E-11" />
+      <entry key="M5" value="6.269398964108833E-5" />
+      <entry key="M10" value="0.007917953627111505" />
+      <entry key="M15" value="0.03972604247400451" />
+      <entry key="M30" value="0.19931392945302265" />
+      <entry key="H1" value="0.44644588636588695" />
+      <entry key="H2" value="0.6681660619680462" />
+      <entry key="H4" value="0.8174142535875221" />
+      <entry key="D1" value="0.9669567165793959" />
+      <entry key="W1" value="0.9952112819258577" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3177532737552997" />
+      <entry key="MS500" value="3.5021728851343465" />
+      <entry key="S2" value="7.2436479319914" />
+      <entry key="S5" value="10.27079242905024" />
+      <entry key="S10" value="12.420866406047555" />
+      <entry key="S30" value="14.586781515371664" />
+      <entry key="S60" value="15.260749306381456" />
+      <entry key="M2" value="15.621768661410913" />
+      <entry key="M5" value="15.849157118108614" />
+      <entry key="M10" value="16.111463890211528" />
+      <entry key="M15" value="16.78341074790946" />
+      <entry key="M30" value="19.781601058721513" />
+      <entry key="H1" value="24.222423790533476" />
+      <entry key="H2" value="28.151330743004397" />
+      <entry key="H4" value="30.784446094610267" />
+      <entry key="D1" value="33.418343369735005" />
+      <entry key="W1" value="33.91570993175638" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NT2eKz8V2lShf3uh9iTjpv4Wd0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.predicion_helper.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;test&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/ML/ML_Projects/Health_Care_Premium_Prediction-Using_Regression-&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2484198d-5584-4980-8595-da3af33b71fb" name="Changes" comment="" />
+      <created>1797256831416</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797256831416</updated>
+      <workItem from="1797256832576" duration="2437000" />
+      <workItem from="1797259807322" duration="5054000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Health_Care_Premium_Prediction_Using_Regression_$main.coverage" NAME="main Coverage Results" MODIFIED="1797259557994" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/app" />
+    <SUITE FILE_PATH="coverage/Health_Care_Premium_Prediction_Using_Regression_$predicion_helper.coverage" NAME="predicion_helper Coverage Results" MODIFIED="1797259413752" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/app" />
+  </component>
+</project>
