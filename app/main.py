@@ -1,0 +1,171 @@
+
+import streamlit as st
+from prediction_helper import predict
+
+# Page Configuration
+st.set_page_config(
+    page_title="Health Insurance Cost Predictor",
+    page_icon="🏥",
+    layout="wide"
+)
+
+st.title("Health Insurance Cost Predictor")
+st.write("Enter your details to predict your health insurance premium.")
+
+# Categorical Options
+categorical_options = {
+    'Gender': ['Male', 'Female'],
+    'Marital Status': ['Unmarried', 'Married'],
+    'BMI Category': ['Normal', 'Obesity', 'Overweight', 'Underweight'],
+    'Smoking Status': ['No Smoking', 'Regular', 'Occasional'],
+    'Employment Status': ['Salaried', 'Self-Employed', 'Freelancer'],
+    'Region': ['Northwest', 'Southeast', 'Northeast', 'Southwest'],
+    'Medical History': [
+        'No Disease',
+        'Diabetes',
+        'High blood pressure',
+        'Diabetes & High blood pressure',
+        'Thyroid',
+        'Heart disease',
+        'High blood pressure & Heart disease',
+        'Diabetes & Thyroid',
+        'Diabetes & Heart disease'
+    ],
+    'Insurance Plan': ['Bronze', 'Silver', 'Gold'],
+    'Income Level': ['<10L', '10L - 25L', '> 40L', '25L - 40L']
+}
+
+# Row 1
+row1 = st.columns(3)
+
+with row1[0]:
+    age = st.number_input(
+        'Age',
+        min_value=18,
+        max_value=100,
+        value=25,
+        step=1
+    )
+
+with row1[1]:
+    number_of_dependants = st.number_input(
+        'Number of Dependants',
+        min_value=0,
+        max_value=20,
+        value=0,
+        step=1
+    )
+
+with row1[2]:
+    income_lakhs = st.number_input(
+        'Income in Lakhs',
+        min_value=0,
+        max_value=200,
+        value=10,
+        step=1
+    )
+
+# Row 2
+row2 = st.columns(3)
+
+with row2[0]:
+    income_level = st.selectbox(
+        'Income Level',
+        categorical_options['Income Level']
+    )
+
+with row2[1]:
+    genetical_risk = st.number_input(
+        'Genetical Risk',
+        min_value=0,
+        max_value=5,
+        value=0,
+        step=1
+    )
+
+with row2[2]:
+    insurance_plan = st.selectbox(
+        'Insurance Plan',
+        categorical_options['Insurance Plan']
+    )
+
+# Row 3
+row3 = st.columns(3)
+
+with row3[0]:
+    employment_status = st.selectbox(
+        'Employment Status',
+        categorical_options['Employment Status']
+    )
+
+with row3[1]:
+    gender = st.selectbox(
+        'Gender',
+        categorical_options['Gender']
+    )
+
+with row3[2]:
+    marital_status = st.selectbox(
+        'Marital Status',
+        categorical_options['Marital Status']
+    )
+
+# Row 4
+row4 = st.columns(3)
+
+with row4[0]:
+    bmi_category = st.selectbox(
+        'BMI Category',
+        categorical_options['BMI Category']
+    )
+
+with row4[1]:
+    smoking_status = st.selectbox(
+        'Smoking Status',
+        categorical_options['Smoking Status']
+    )
+
+with row4[2]:
+    region = st.selectbox(
+        'Region',
+        categorical_options['Region']
+    )
+
+# Row 5
+row5 = st.columns(3)
+
+with row5[0]:
+    medical_history = st.selectbox(
+        'Medical History',
+        categorical_options['Medical History']
+    )
+
+# Collect Input Values
+input_dict = {
+    'Age': age,
+    'Number of Dependants': number_of_dependants,
+    'Income in Lakhs': income_lakhs,
+    'Income Level': income_level,
+    'Genetical Risk': genetical_risk,
+    'Insurance Plan': insurance_plan,
+    'Employment Status': employment_status,
+    'Gender': gender,
+    'Marital Status': marital_status,
+    'BMI Category': bmi_category,
+    'Smoking Status': smoking_status,
+    'Region': region,
+    'Medical History': medical_history
+}
+
+# Prediction Button
+if st.button('Predict', type="primary"):
+
+    try:
+        prediction = predict(input_dict)
+
+        st.success(
+            f'Predicted Health Insurance Cost: {prediction:,.2f}'
+        )
+
+    except Exception as e:
+        st.error(f'Prediction Error: {e}')
