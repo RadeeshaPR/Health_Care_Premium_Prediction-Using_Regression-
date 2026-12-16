@@ -167,6 +167,7 @@ def handle_scaling(age, df):
 
     else:
         scaler_object = scaler_adult
+        
 
     cols_to_scale = scaler_object['cols_to_scale']
     scaler = scaler_object['scaler']
